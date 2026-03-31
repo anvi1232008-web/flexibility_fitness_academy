@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexibility Fitness Academy | Bhanu Lahoria</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/dist/css/all.min.css" rel="stylesheet">
+    <style>
+        :root { --gold: #b08d57; --dark: #1a1a1a; --bg: #ffffff; --gray: #f8f8f8; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg); color: var(--dark); font-family: 'Montserrat', sans-serif; line-height: 1.6; }
+        
+        header { padding: 80px 20px; text-align: center; background: var(--gray); border-bottom: 4px solid var(--gold); }
+        h1 { font-family: 'Oswald', sans-serif; font-size: clamp(2rem, 10vw, 4rem); text-transform: uppercase; margin-bottom: 5px; }
+        .sub-text { color: var(--gold); font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 20px; }
+
+        /* WhatsApp Form Styling */
+        .registration-section { padding: 80px 10%; background: #fff; text-align: center; }
+        .form-container { max-width: 500px; margin: 40px auto; text-align: left; background: var(--gray); padding: 30px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-weight: 700; margin-bottom: 8px; font-size: 0.8rem; text-transform: uppercase; color: #555; }
+        .form-group input, .form-group select { 
+            width: 100%; padding: 15px; border: 1px solid #ddd; font-family: 'Montserrat'; border-radius: 8px; font-size: 1rem;
+        }
+        .whatsapp-btn { 
+            background: #25D366; color: white; border: none; padding: 18px; 
+            width: 100%; font-weight: 800; cursor: pointer; text-transform: uppercase; 
+            letter-spacing: 1px; border-radius: 8px; display: flex; align-items: center; justify-content: center; gap: 10px;
+            font-size: 1rem; transition: 0.3s;
+        }
+        .whatsapp-btn:hover { background: #128C7E; transform: translateY(-2px); }
+
+        /* Other Sections */
+        .trainer-box { padding: 60px 10%; text-align: center; }
+        .name-card { border: 1px solid #eee; padding: 40px; display: inline-block; background: white; }
+        .name-card h2 { font-family: 'Oswald', sans-serif; font-size: 3rem; text-transform: uppercase; }
+        .what-we-offer { padding: 60px 10%; background: var(--gray); text-align: center; }
+        .offer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .offer-item { background: white; padding: 30px; border: 1px solid #eee; transition: 0.3s; }
+        .offer-item:hover { border-bottom: 4px solid var(--gold); }
+        .offer-item i { font-size: 1.8rem; color: var(--gold); margin-bottom: 10px; }
+        .fees-box { padding: 80px 10%; background: var(--dark); color: white; text-align: center; }
+        .price-text { font-size: 5rem; font-weight: 800; color: var(--gold); }
+        .batch-section { padding: 80px 10%; text-align: center; }
+        .batch-container { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; }
+        .batch-card { flex: 1; min-width: 300px; background: var(--gray); padding: 40px 20px; border-top: 6px solid var(--gold); }
+        .big-time { font-size: 1.8rem; font-weight: 800; font-family: 'Oswald', sans-serif; margin-bottom: 10px; }
+        footer { padding: 60px; text-align: center; background: #fff; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Flexibility</h1>
+        <p class="sub-text">Fitness Academy</p>
+        <p style="font-weight: 700; letter-spacing: 1px;">Offline Academy & Online Sessions</p>
+    </header>
+
+    <section class="trainer-box">
+        <div class="name-card">
+            <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem;">Head Coach</p>
+            <h2>Bhanu Lahoria</h2>
+            <p style="color: var(--gold); font-weight: 700; margin-top: 10px;">Expert Coaching • Personal Attention • Best Results</p>
+        </div>
+    </section>
+
+    <section class="what-we-offer">
+        <h2 style="font-family: 'Oswald'; margin-bottom: 40px; letter-spacing: 2px;">OUR SPECIALITIES</h2>
+        <div class="offer-grid">
+            <div class="offer-item"><i class="fas fa-apple-alt"></i><h3>Diet & Nutrition</h3></div>
+            <div class="offer-item"><i class="fas fa-bolt"></i><h3>Zumba</h3></div>
+            <div class="offer-item"><i class="fas fa-expand"></i><h3>Stretching</h3></div>
+            <div class="offer-item"><i class="fas fa-heartbeat"></i><h3>Cardio</h3></div>
+            <div class="offer-item"><i class="fas fa-chart-line"></i><h3>Graph Training</h3></div>
+            <div class="offer-item"><i class="fas fa-dumbbell"></i><h3>Platform Training</h3></div>
+        </div>
+    </section>
+
+    <section class="registration-section">
+        <h2 style="font-family: 'Oswald'; font-size: 2.5rem; text-transform: uppercase;">Register Now</h2>
+        <p>Send your details directly on WhatsApp to book a slot.</p>
+        
+        <div class="form-container">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="wa_name" placeholder="Your Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Age Group</label>
+                <select id="wa_age">
+                    <option value="" disabled selected>Select Age Group</option>
+                    <option value="Below 13">Below 13 (Kids)</option>
+                    <option value="13-19">13 - 19 (Teens)</option>
+                    <option value="20-35">20 - 35</option>
+                    <option value="35-50">35 - 50</option>
+                    <option value="50+">50+</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Batch Interest</label>
+                <select id="wa_batch">
+                    <option value="Morning Batch">Morning Batch</option>
+                    <option value="Evening Batch">Evening Batch</option>
+                    <option value="Online Training">Online Training</option>
+                </select>
+            </div>
+            <button onclick="sendToWhatsApp()" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> Send Inquiry on WhatsApp
+            </button>
+        </div>
+    </section>
+
+    <section class="fees-box">
+        <p style="letter-spacing: 2px;">PREMIUM MEMBERSHIP</p>
+        <div class="price-text">₹699</div>
+        <p>Full Workout + Personal Diet Chart</p>
+    </section>
+
+    <section class="batch-section">
+        <h2 style="font-family: 'Oswald'; margin-bottom: 40px; letter-spacing: 2px;">DAILY BATCHES</h2>
+        <div class="batch-container">
+            <div class="batch-card">
+                <h3>Morning</h3>
+                <div class="big-time">05:00 — 06:00 AM</div>
+                <div class="big-time">06:00 — 07:00 AM</div>
+                <div class="big-time">11:00 — 12:00 PM</div>
+            </div>
+            <div class="batch-card">
+                <h3>Evening</h3>
+                <div class="big-time">04:00 — 05:00 PM</div>
+                <div class="big-time">05:00 — 06:00 PM</div>
+                <div class="big-time">06:00 — 07:00 PM</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Instagram: @fitness_plateform_</p>
+        <h2 style="margin: 15px 0; font-family: 'Oswald';">+91 8708474492</h2>
+        <p style="font-size: 0.7rem; opacity: 0.5;">#FlexibilityFitnessAcademy | 2026</p>
+        <p style="font-size: 0.7rem; margin-top: 5px; opacity: 0.8;">Designed by Anvi ✨</p>
+    </footer>
+
+    <script>
+        function sendToWhatsApp() {
+            let name = document.getElementById('wa_name').value;
+            let age = document.getElementById('wa_age').value;
+            let batch = document.getElementById('wa_batch').value;
+            let phoneNumber = "918708474492"; // Bhanu Didii's Number
+
+            if(name == "") {
+                alert("Please enter your name");
+                return;
+            }
+            if(age == "") {
+                alert("Please select your age group");
+                return;
+            }
+
+            let message = "Hello Bhanu Ma'am, I want to join Flexibility Fitness Academy.%0a%0a" + 
+                          "*Name:* " + name + "%0a" + 
+                          "*Age Group:* " + age + "%0a" + 
+                          "*Interested in:* " + batch + "%0a" +
+                          "Please share more details!";
+
+            window.open("https://api.whatsapp.com/send?phone=" + phoneNumber + "&text=" + message, '_blank');
+        }
+    </script>
+
+</body>
+</html>
